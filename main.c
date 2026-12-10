@@ -11,7 +11,7 @@ int main() {
     inisialisasi_abjad(grup);
 
     printf("Masukkan nama file input (txt): ");
-    scanf("%99s", nama_txt);
+    scanf("%s", nama_txt);
 
     // Memanggil fungsi Anggota 1
     total_kata_unik = proses_file_teks(nama_txt, grup);
@@ -51,7 +51,7 @@ int main() {
                 sudah_simpan = 1;
             }
             printf("Masukkan kata yang dicari: ");
-            scanf("%99s", target);
+            scanf("%s", target);
             cari_kata_binari(nama_bin, target);
         } 
         else if (pilihan == 4) {
@@ -64,4 +64,3 @@ int main() {
 
     bebaskan_memori(grup);
     return 0;
-}
